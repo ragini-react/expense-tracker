@@ -1,0 +1,460 @@
+{
+  "expenses": [
+    {
+      "id": "1762711718682",
+      "amount": 150,
+      "date": "2025-09-01",
+      "description": "Kirana saman",
+      "categoryId": "1760292549309",
+      "subCategoryId": "1762711712801",
+      "attachment": "",
+      "location": "Ambedkar Nagar",
+      "createdAt": "2025-11-09T18:08:38.682Z",
+      "updatedAt": "2025-11-09T18:08:38.682Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762711810018",
+      "amount": 180,
+      "date": "2025-09-01",
+      "description": "Khana ",
+      "categoryId": "1762711766276",
+      "subCategoryId": "1762711808226",
+      "attachment": "",
+      "location": "Chappan",
+      "createdAt": "2025-11-09T18:10:10.018Z",
+      "updatedAt": "2025-11-09T18:10:10.018Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762711862426",
+      "amount": 20,
+      "date": "2025-09-01",
+      "description": "Grocery",
+      "categoryId": "1760292549309",
+      "subCategoryId": "1762711712801",
+      "attachment": "",
+      "location": "Ambedkar Nagar",
+      "createdAt": "2025-11-09T18:11:02.426Z",
+      "updatedAt": "2025-11-09T18:11:02.426Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762711899855",
+      "amount": 23,
+      "date": "2025-09-01",
+      "description": "milk bread",
+      "categoryId": "1760292549309",
+      "subCategoryId": "1762711712801",
+      "attachment": "",
+      "location": "Ambedkar Nagar",
+      "createdAt": "2025-11-09T18:11:39.855Z",
+      "updatedAt": "2025-11-09T18:11:39.855Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762711937897",
+      "amount": 300,
+      "date": "2025-09-01",
+      "description": "Doctor Dv",
+      "categoryId": "4",
+      "subCategoryId": "1762711930559",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-09T18:12:17.897Z",
+      "updatedAt": "2025-11-09T18:12:17.897Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762711972504",
+      "amount": 80,
+      "date": "2025-09-01",
+      "description": "Momos ",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-09T18:12:52.504Z",
+      "updatedAt": "2025-11-09T18:12:52.504Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762712003400",
+      "amount": 20,
+      "date": "2025-09-01",
+      "description": "Juice",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Lig",
+      "createdAt": "2025-11-09T18:13:23.400Z",
+      "updatedAt": "2025-11-09T18:13:23.400Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762712033709",
+      "amount": 64,
+      "date": "2025-09-01",
+      "description": "Paratha",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "lig",
+      "createdAt": "2025-11-09T18:13:53.709Z",
+      "updatedAt": "2025-11-09T18:13:53.709Z",
+      "isUpdated": false
+    },
+    {
+      "id": "1762712076378",
+      "amount": 55,
+      "date": "2025-09-01",
+      "description": "Vegitables",
+      "categoryId": "1762712065584",
+      "subCategoryId": "1762712072944",
+      "attachment": "",
+      "location": "Lig",
+      "createdAt": "2025-11-09T18:14:36.378Z",
+      "updatedAt": "2025-11-09T18:14:36.378Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796284890,
+      "amount": 20,
+      "date": "2025-09-02",
+      "description": "bus ",
+      "categoryId": "1762796270235",
+      "subCategoryId": "1762796275718",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-10T17:38:04.890Z",
+      "updatedAt": "2025-11-10T17:38:04.890Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796331277,
+      "amount": 120,
+      "date": "2025-09-02",
+      "description": "Medical",
+      "categoryId": "4",
+      "subCategoryId": "1762711930559",
+      "attachment": "",
+      "location": "",
+      "createdAt": "2025-11-10T17:38:51.277Z",
+      "updatedAt": "2025-11-10T17:38:51.277Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796359970,
+      "amount": 20,
+      "date": "2025-09-02",
+      "description": "Fulki",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:39:19.970Z",
+      "updatedAt": "2025-11-10T17:39:19.970Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796396261,
+      "amount": 100,
+      "date": "2025-09-02",
+      "description": "Apple",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:39:56.261Z",
+      "updatedAt": "2025-11-10T17:39:56.261Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796479500,
+      "amount": 160,
+      "date": "2025-09-02",
+      "description": "cooker",
+      "categoryId": "1762796454611",
+      "subCategoryId": "1762711712801",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:41:19.500Z",
+      "updatedAt": "2025-11-10T17:41:19.500Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796514183,
+      "amount": 70,
+      "date": "2025-09-02",
+      "description": "Sbji",
+      "categoryId": "1762712065584",
+      "subCategoryId": "1762712072944",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:41:54.183Z",
+      "updatedAt": "2025-11-10T17:41:54.183Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796545561,
+      "amount": 300,
+      "date": "2025-09-02",
+      "description": "Medical",
+      "categoryId": "4",
+      "subCategoryId": "1762711930559",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-10T17:42:25.561Z",
+      "updatedAt": "2025-11-10T17:42:25.561Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796586250,
+      "amount": 21,
+      "date": "2025-09-02",
+      "description": "Nhi pta",
+      "categoryId": "1762796577028",
+      "subCategoryId": "1762796581947",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:43:06.250Z",
+      "updatedAt": "2025-11-10T17:43:06.250Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796620263,
+      "amount": 130,
+      "date": "2025-09-02",
+      "description": "oil",
+      "categoryId": "1760292549309",
+      "subCategoryId": "1762796615122",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:43:40.263Z",
+      "updatedAt": "2025-11-10T17:43:40.263Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762796652449,
+      "amount": 20,
+      "date": "2025-09-02",
+      "description": "Milk",
+      "categoryId": "1762796454611",
+      "subCategoryId": "1762711712801",
+      "attachment": "",
+      "location": "Lig",
+      "createdAt": "2025-11-10T17:44:12.449Z",
+      "updatedAt": "2025-11-10T17:44:12.449Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762797296262,
+      "amount": 10,
+      "date": "2025-09-03",
+      "description": "Tea",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:54:56.262Z",
+      "updatedAt": "2025-11-10T17:54:56.262Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762797319832,
+      "amount": 150,
+      "date": "2025-09-03",
+      "description": "Kirana",
+      "categoryId": "1760292549309",
+      "subCategoryId": "1762796615122",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:55:19.832Z",
+      "updatedAt": "2025-11-10T17:55:19.832Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762797416169,
+      "amount": 2,
+      "date": "2025-09-03",
+      "description": "Subscription",
+      "categoryId": "5",
+      "subCategoryId": "1762797411904",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:56:56.169Z",
+      "updatedAt": "2025-11-10T17:56:56.169Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762797469863,
+      "amount": 300,
+      "date": "2025-09-03",
+      "description": "Medical",
+      "categoryId": "4",
+      "subCategoryId": "1762711930559",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-10T17:57:49.863Z",
+      "updatedAt": "2025-11-10T17:57:49.863Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762797493535,
+      "amount": 67,
+      "date": "2025-09-03",
+      "description": "Khana",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T17:58:13.535Z",
+      "updatedAt": "2025-11-10T17:58:13.535Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762798774849,
+      "amount": 67,
+      "date": "2025-09-04",
+      "description": "Nasta",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T18:19:34.849Z",
+      "updatedAt": "2025-11-10T18:19:34.849Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762798805369,
+      "amount": 600,
+      "date": "2025-09-04",
+      "description": "Medical",
+      "categoryId": "4",
+      "subCategoryId": "1762711930559",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-10T18:20:05.369Z",
+      "updatedAt": "2025-11-10T18:20:05.369Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762798827153,
+      "amount": 70,
+      "date": "2025-09-04",
+      "description": "Momos",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "VijayNagar",
+      "createdAt": "2025-11-10T18:20:27.153Z",
+      "updatedAt": "2025-11-10T18:20:27.153Z",
+      "isUpdated": false
+    },
+    {
+      "id": 1762798849678,
+      "amount": 20,
+      "date": "2025-09-04",
+      "description": "Juice",
+      "categoryId": "1",
+      "subCategoryId": "1762711967215",
+      "attachment": "",
+      "location": "Indore",
+      "createdAt": "2025-11-10T18:20:49.678Z",
+      "updatedAt": "2025-11-10T18:20:49.678Z",
+      "isUpdated": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Food"
+    },
+    {
+      "id": "2",
+      "name": "Shopping"
+    },
+    {
+      "id": "3",
+      "name": "Recharge"
+    },
+    {
+      "id": "4",
+      "name": "Medical"
+    },
+    {
+      "id": "5",
+      "name": "Entertainment"
+    },
+    {
+      "id": "6",
+      "name": "Petrol"
+    },
+    {
+      "id": "1760292549309",
+      "name": "Grocery"
+    },
+    {
+      "id": "1760292965073",
+      "name": "Movie"
+    },
+    {
+      "id": "1762711766276",
+      "name": "Dinner"
+    },
+    {
+      "id": "1762712065584",
+      "name": "Vegitables"
+    },
+    {
+      "id": "1762796270235",
+      "name": "Travel"
+    },
+    {
+      "id": "1762796454611",
+      "name": "Daily Needs"
+    },
+    {
+      "id": "1762796577028",
+      "name": "Other"
+    }
+  ],
+  "subCategories": [
+    {
+      "id": "1762711712801",
+      "name": "Daily Needs"
+    },
+    {
+      "id": "1762711808226",
+      "name": "Dinner"
+    },
+    {
+      "id": "1762711930559",
+      "name": "Medical"
+    },
+    {
+      "id": "1762711967215",
+      "name": "Food"
+    },
+    {
+      "id": "1762712072944",
+      "name": "Vegitables"
+    },
+    {
+      "id": "1762796275718",
+      "name": "Travel"
+    },
+    {
+      "id": "1762796581947",
+      "name": "Other"
+    },
+    {
+      "id": "1762796615122",
+      "name": "Grocery"
+    },
+    {
+      "id": "1762797411904",
+      "name": "Entertainment"
+    }
+  ]
+}
